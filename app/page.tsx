@@ -246,6 +246,7 @@ export default function Home() {
 
         <div className="relative z-10 mx-auto max-w-7xl">
 
+        <FadeIn>
           <div className="mb-20 text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.35em] text-yellow-500">
               What We Do
@@ -259,10 +260,12 @@ export default function Home() {
               We bring together education, artificial intelligence and technology
               to create opportunities, develop skills and build innovative solutions.
             </p>
-          </div>
+            </div>
+        </FadeIn>
 
           {/* SERVICE CARDS */}
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-7">
+          <FadeIn delay={0.2}>
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-7">
 
             {[
               {
@@ -330,7 +333,8 @@ export default function Home() {
 
             ))}
 
-          </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 
@@ -343,7 +347,7 @@ export default function Home() {
         <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-yellow-500/5 blur-[120px]"></div>
 
         <div className="relative z-10 mx-auto max-w-7xl">
-
+        <FadeIn>
           <div className="mb-20 text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.35em] text-yellow-500">
               Our Work
@@ -358,9 +362,11 @@ export default function Home() {
               technology, creativity and innovation.
             </p>
           </div>
+        </FadeIn>
 
           {/* PROJECT CARDS */}
-          <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 md:gap-7 lg:grid-cols-3 lg:gap-8">
+          <FadeIn delay={0.2}>
+  <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 md:gap-7 lg:grid-cols-3 lg:gap-8">
 
             {/* PROJECT ONE */}
             <div className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[#111f32] p-5 sm:p-6 md:p-8 transition-all duration-500 hover:-translate-y-2 hover:border-yellow-500/60 hover:shadow-xl hover:shadow-yellow-500/10">
@@ -467,7 +473,8 @@ export default function Home() {
               </div>
             </div>
 
-          </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 
@@ -475,6 +482,7 @@ export default function Home() {
       <section id="founder" className="bg-[#0c192a] px-4 py-16 sm:px-6 sm:py-20 md:px-16 md:py-24">
         <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 sm:gap-10 md:grid-cols-2 md:gap-12">
 
+        <FadeIn>
           <div>
             <p className="mb-4 font-semibold uppercase tracking-[0.3em] text-yellow-500">
               Meet the Founder
@@ -503,9 +511,11 @@ export default function Home() {
                 "The future belongs to those who learn, build and innovate."
               </p>
             </div>
-          </div>
+            </div>
+          </FadeIn>
 
-          <div className="flex min-h-[350px] items-center justify-center rounded-2xl border border-yellow-500/30 bg-[#111f32] p-10">
+          <FadeIn delay={0.2}>
+            <div className="flex min-h-[350px] items-center justify-center rounded-2xl border border-yellow-500/30 bg-[#111f32] p-10">
             <div className="text-center">
 
               <div className="mx-auto mb-6 h-32 w-32 overflow-hidden rounded-full border-4 border-yellow-500 shadow-xl shadow-yellow-500/20">
@@ -531,7 +541,8 @@ export default function Home() {
               </p>
 
             </div>
-          </div>
+            </div>
+          </FadeIn>
 
         </div>
       </section>
@@ -541,7 +552,8 @@ export default function Home() {
         id="contact"
         className="bg-[#07111f] px-4 py-16 text-center sm:px-6 sm:py-20 md:px-16 md:py-24"
       >
-
+      <FadeIn>
+        <div>
         <p className="text-sm tracking-widest text-yellow-500">
           LET'S CONNECT
         </p>
@@ -555,7 +567,11 @@ export default function Home() {
           artificial intelligence solutions or data science services,
           we would love to hear from you.
         </p>
+          </div>
+        </FadeIn>
 
+      <FadeIn delay={0.2}>
+        <div className="mx-auto mt-8 flex w-full max-w-md flex-col justify-center gap-4 px-4 sm:mt-10 sm:max-w-none sm:flex-row"></div>
         <div className="mx-auto mt-8 flex w-full max-w-md flex-col justify-center gap-4 px-4 sm:mt-10 sm:max-w-none sm:flex-row">
 
           <a
@@ -575,12 +591,14 @@ export default function Home() {
           </a>
 
         </div>
+      </FadeIn>
       </section>
 
       {/* FOOTER SECTION */}
       <footer className="border-t border-white/10 bg-[#040b14] px-4 py-10 sm:px-6 sm:py-12 md:px-16">
 
-        <div className="grid grid-cols-1 gap-8 sm:gap-10 md:grid-cols-3">
+        <FadeIn>
+          <div className="grid grid-cols-1 gap-8 sm:gap-10 md:grid-cols-3">
 
           {/* BRAND */}
           <div>
@@ -624,10 +642,12 @@ export default function Home() {
             </div>
           </div>
 
-        </div>
+          </div>
+        </FadeIn>
 
         {/* COPYRIGHT */}
-        <div className="mt-12 border-t border-white/10 pt-7 text-center">
+        <FadeIn delay={0.2}>
+          <div className="mt-12 border-t border-white/10 pt-7 text-center">
 
           <p className="text-sm text-gray-500">
             © 2026 SMICER_AI & TECHNOLOGIES. All rights reserved.
@@ -637,7 +657,8 @@ export default function Home() {
             Empowering Minds. Engineering Intelligence. Building the Future.
           </p>
 
-        </div>
+          </div>
+        </FadeIn>
       </footer>
 
     </main>
